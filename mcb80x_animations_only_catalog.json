@@ -1,0 +1,392 @@
+[
+  {
+    "vid": "V000200",
+    "file": "harvard_mcb80x/mcb80x_V000200_mcb80x_unit.mp4",
+    "filename": "mcb80x_V000200_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V000200_mcb80x_unit.mp4",
+    "duration_s": 274.8,
+    "res": "1280x720",
+    "size_mb": 20.56
+  },
+  {
+    "vid": "V000600",
+    "file": "harvard_mcb80x/07_ion_filters_V000600.mp4",
+    "filename": "07_ion_filters_V000600.mp4",
+    "group": "L1_Resting",
+    "title": "Ion Filters",
+    "duration_s": 204.1,
+    "res": "1280x720",
+    "size_mb": 12.98
+  },
+  {
+    "vid": "V000800",
+    "file": "harvard_mcb80x/mcb80x_V000800_mcb80x_unit.mp4",
+    "filename": "mcb80x_V000800_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V000800_mcb80x_unit.mp4",
+    "duration_s": 105.2,
+    "res": "1280x720",
+    "size_mb": 7.6
+  },
+  {
+    "vid": "V001600",
+    "file": "harvard_mcb80x/11_signals_in_nervous_system_V001600.mp4",
+    "filename": "11_signals_in_nervous_system_V001600.mp4",
+    "group": "L4_Propagation",
+    "title": "Signals in the Nervous System",
+    "duration_s": 115.4,
+    "res": "1280x720",
+    "size_mb": 12.4
+  },
+  {
+    "vid": "V002100",
+    "file": "harvard_mcb80x/mcb80x_V002100_mcb80x_unit.mp4",
+    "filename": "mcb80x_V002100_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V002100_mcb80x_unit.mp4",
+    "duration_s": 160.2,
+    "res": "1280x720",
+    "size_mb": 12.49
+  },
+  {
+    "vid": "V003200",
+    "file": "harvard_mcb80x/00_intro_mcb80x_V003200.mp4",
+    "filename": "00_intro_mcb80x_V003200.mp4",
+    "group": "MCB80x",
+    "title": "00_intro_mcb80x_V003200.mp4",
+    "duration_s": 91.6,
+    "res": "1280x720",
+    "size_mb": 7.54
+  },
+  {
+    "vid": "V003600",
+    "file": "harvard_mcb80x/mcb80x_V003600_diy_backyardbrains_grasshopper_vision.mp4",
+    "filename": "mcb80x_V003600_diy_backyardbrains_grasshopper_vision.mp4",
+    "group": "DIY_BackyardBrains",
+    "title": "Grasshopper Vision",
+    "duration_s": 1001.8,
+    "res": "1280x720",
+    "size_mb": 100.43
+  },
+  {
+    "vid": "V003700",
+    "file": "harvard_mcb80x/mcb80x_V003700_l3_actionpot_the_currents_behind_the_action_potential.mp4",
+    "filename": "mcb80x_V003700_l3_actionpot_the_currents_behind_the_action_potential.mp4",
+    "group": "L3_ActionPot",
+    "title": "The Currents Behind the Action Potential",
+    "duration_s": 46.7,
+    "res": "1280x720",
+    "size_mb": 0.97
+  },
+  {
+    "vid": "V003800",
+    "file": "harvard_mcb80x/mcb80x_V003800_mcb80x_unit.mp4",
+    "filename": "mcb80x_V003800_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V003800_mcb80x_unit.mp4",
+    "duration_s": 85.1,
+    "res": "1280x720",
+    "size_mb": 1.56
+  },
+  {
+    "vid": "V003900",
+    "file": "harvard_mcb80x/mcb80x_V003900_mcb80x_unit.mp4",
+    "filename": "mcb80x_V003900_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V003900_mcb80x_unit.mp4",
+    "duration_s": 189.4,
+    "res": "1280x720",
+    "size_mb": 3.4
+  },
+  {
+    "vid": "V004000",
+    "file": "harvard_mcb80x/mcb80x_V004000_l3_actionpot_the_currents_behind_the_action_potential.mp4",
+    "filename": "mcb80x_V004000_l3_actionpot_the_currents_behind_the_action_potential.mp4",
+    "group": "L3_ActionPot",
+    "title": "The Currents Behind the Action Potential",
+    "duration_s": 185.2,
+    "res": "1280x720",
+    "size_mb": 3.84
+  },
+  {
+    "vid": "V004100",
+    "file": "harvard_mcb80x/mcb80x_V004100_l1_resting_the_ghk_equation.mp4",
+    "filename": "mcb80x_V004100_l1_resting_the_ghk_equation.mp4",
+    "group": "L1_Resting",
+    "title": "The GHK Equation",
+    "duration_s": 293.4,
+    "res": "1280x720",
+    "size_mb": 15.69
+  },
+  {
+    "vid": "V004200",
+    "file": "harvard_mcb80x/mcb80x_V004200_mcb80x_unit.mp4",
+    "filename": "mcb80x_V004200_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V004200_mcb80x_unit.mp4",
+    "duration_s": 48.8,
+    "res": "1280x720",
+    "size_mb": 0.77
+  },
+  {
+    "vid": "V004400",
+    "file": "harvard_mcb80x/mcb80x_V004400_mcb80x_unit.mp4",
+    "filename": "mcb80x_V004400_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V004400_mcb80x_unit.mp4",
+    "duration_s": 159.3,
+    "res": "1280x720",
+    "size_mb": 3.06
+  },
+  {
+    "vid": "V004500",
+    "file": "harvard_mcb80x/mcb80x_V004500_mcb80x_unit.mp4",
+    "filename": "mcb80x_V004500_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V004500_mcb80x_unit.mp4",
+    "duration_s": 246.3,
+    "res": "1280x720",
+    "size_mb": 5.09
+  },
+  {
+    "vid": "V004600",
+    "file": "harvard_mcb80x/mcb80x_V004600_mcb80x_unit.mp4",
+    "filename": "mcb80x_V004600_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V004600_mcb80x_unit.mp4",
+    "duration_s": 77.8,
+    "res": "1280x720",
+    "size_mb": 1.34
+  },
+  {
+    "vid": "V004700",
+    "file": "harvard_mcb80x/mcb80x_V004700_l4_propagation_myelination_i.mp4",
+    "filename": "mcb80x_V004700_l4_propagation_myelination_i.mp4",
+    "group": "L4_Propagation",
+    "title": "Myelination I",
+    "duration_s": 60.7,
+    "res": "1280x720",
+    "size_mb": 1.21
+  },
+  {
+    "vid": "V004800",
+    "file": "harvard_mcb80x/mcb80x_V004800_mcb80x_unit.mp4",
+    "filename": "mcb80x_V004800_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V004800_mcb80x_unit.mp4",
+    "duration_s": 100.9,
+    "res": "1280x720",
+    "size_mb": 1.71
+  },
+  {
+    "vid": "V004900",
+    "file": "harvard_mcb80x/mcb80x_V004900_l4_propagation_myelination_i.mp4",
+    "filename": "mcb80x_V004900_l4_propagation_myelination_i.mp4",
+    "group": "L4_Propagation",
+    "title": "Myelination I",
+    "duration_s": 174.7,
+    "res": "1280x720",
+    "size_mb": 3.4
+  },
+  {
+    "vid": "V005000",
+    "file": "harvard_mcb80x/mcb80x_V005000_l3_actionpot_the_phases_of_the_action_potential.mp4",
+    "filename": "mcb80x_V005000_l3_actionpot_the_phases_of_the_action_potential.mp4",
+    "group": "L3_ActionPot",
+    "title": "The Phases of the Action Potential",
+    "duration_s": 146.1,
+    "res": "1280x720",
+    "size_mb": 3.02
+  },
+  {
+    "vid": "V005100",
+    "file": "harvard_mcb80x/mcb80x_V005100_l3_actionpot_the_phases_of_the_action_potential.mp4",
+    "filename": "mcb80x_V005100_l3_actionpot_the_phases_of_the_action_potential.mp4",
+    "group": "L3_ActionPot",
+    "title": "The Phases of the Action Potential",
+    "duration_s": 91.3,
+    "res": "1280x720",
+    "size_mb": 1.95
+  },
+  {
+    "vid": "V005200",
+    "file": "harvard_mcb80x/mcb80x_V005200_l4_propagation_myelination_ii.mp4",
+    "filename": "mcb80x_V005200_l4_propagation_myelination_ii.mp4",
+    "group": "L4_Propagation",
+    "title": "Myelination II",
+    "duration_s": 96.4,
+    "res": "1280x720",
+    "size_mb": 1.74
+  },
+  {
+    "vid": "V005300",
+    "file": "harvard_mcb80x/mcb80x_V005300_mcb80x_unit.mp4",
+    "filename": "mcb80x_V005300_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V005300_mcb80x_unit.mp4",
+    "duration_s": 58.3,
+    "res": "1280x720",
+    "size_mb": 1.06
+  },
+  {
+    "vid": "V005400",
+    "file": "harvard_mcb80x/mcb80x_V005400_l4_propagation_myelination_i.mp4",
+    "filename": "mcb80x_V005400_l4_propagation_myelination_i.mp4",
+    "group": "L4_Propagation",
+    "title": "Myelination I",
+    "duration_s": 102.9,
+    "res": "1280x720",
+    "size_mb": 1.94
+  },
+  {
+    "vid": "V005500",
+    "file": "harvard_mcb80x/mcb80x_V005500_mcb80x_unit.mp4",
+    "filename": "mcb80x_V005500_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V005500_mcb80x_unit.mp4",
+    "duration_s": 63.2,
+    "res": "1280x720",
+    "size_mb": 1.08
+  },
+  {
+    "vid": "V005600",
+    "file": "harvard_mcb80x/mcb80x_V005600_l3_actionpot_the_phases_of_the_action_potential.mp4",
+    "filename": "mcb80x_V005600_l3_actionpot_the_phases_of_the_action_potential.mp4",
+    "group": "L3_ActionPot",
+    "title": "The Phases of the Action Potential",
+    "duration_s": 135.6,
+    "res": "1280x720",
+    "size_mb": 2.41
+  },
+  {
+    "vid": "V005700",
+    "file": "harvard_mcb80x/mcb80x_V005700_mcb80x_unit.mp4",
+    "filename": "mcb80x_V005700_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V005700_mcb80x_unit.mp4",
+    "duration_s": 148.9,
+    "res": "1280x720",
+    "size_mb": 2.55
+  },
+  {
+    "vid": "V005800",
+    "file": "harvard_mcb80x/mcb80x_V005800_l4_propagation_speeding_up_the_action_potential.mp4",
+    "filename": "mcb80x_V005800_l4_propagation_speeding_up_the_action_potential.mp4",
+    "group": "L4_Propagation",
+    "title": "Speeding Up the Action Potential",
+    "duration_s": 68.5,
+    "res": "1280x720",
+    "size_mb": 1.25
+  },
+  {
+    "vid": "V005900",
+    "file": "harvard_mcb80x/mcb80x_V005900_l4_propagation_speeding_up_the_action_potential.mp4",
+    "filename": "mcb80x_V005900_l4_propagation_speeding_up_the_action_potential.mp4",
+    "group": "L4_Propagation",
+    "title": "Speeding Up the Action Potential",
+    "duration_s": 104.4,
+    "res": "1280x720",
+    "size_mb": 1.94
+  },
+  {
+    "vid": "V006000",
+    "file": "harvard_mcb80x/mcb80x_V006000_l1_resting_the_nernst_potential.mp4",
+    "filename": "mcb80x_V006000_l1_resting_the_nernst_potential.mp4",
+    "group": "L1_Resting",
+    "title": "The Nernst Potential",
+    "duration_s": 53.5,
+    "res": "1280x720",
+    "size_mb": 1.8
+  },
+  {
+    "vid": "V006100",
+    "file": "harvard_mcb80x/mcb80x_V006100_mcb80x_unit.mp4",
+    "filename": "mcb80x_V006100_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V006100_mcb80x_unit.mp4",
+    "duration_s": 167.6,
+    "res": "1280x720",
+    "size_mb": 4.08
+  },
+  {
+    "vid": "V006200",
+    "file": "harvard_mcb80x/mcb80x_V006200_l1_resting_the_nernst_potential.mp4",
+    "filename": "mcb80x_V006200_l1_resting_the_nernst_potential.mp4",
+    "group": "L1_Resting",
+    "title": "The Nernst Potential",
+    "duration_s": 304.6,
+    "res": "1280x720",
+    "size_mb": 14.03
+  },
+  {
+    "vid": "V006300",
+    "file": "harvard_mcb80x/mcb80x_V006300_mcb80x_unit.mp4",
+    "filename": "mcb80x_V006300_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V006300_mcb80x_unit.mp4",
+    "duration_s": 68.3,
+    "res": "1280x720",
+    "size_mb": 1.39
+  },
+  {
+    "vid": "V006400",
+    "file": "harvard_mcb80x/mcb80x_V006400_mcb80x_unit.mp4",
+    "filename": "mcb80x_V006400_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V006400_mcb80x_unit.mp4",
+    "duration_s": 87.9,
+    "res": "1280x720",
+    "size_mb": 1.75
+  },
+  {
+    "vid": "V006500",
+    "file": "harvard_mcb80x/mcb80x_V006500_mcb80x_unit.mp4",
+    "filename": "mcb80x_V006500_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V006500_mcb80x_unit.mp4",
+    "duration_s": 142.5,
+    "res": "1280x720",
+    "size_mb": 4.26
+  },
+  {
+    "vid": "V006600",
+    "file": "harvard_mcb80x/mcb80x_V006600_mcb80x_unit.mp4",
+    "filename": "mcb80x_V006600_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V006600_mcb80x_unit.mp4",
+    "duration_s": 309.4,
+    "res": "1280x720",
+    "size_mb": 9.18
+  },
+  {
+    "vid": "V006700",
+    "file": "harvard_mcb80x/mcb80x_V006700_mcb80x_unit.mp4",
+    "filename": "mcb80x_V006700_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V006700_mcb80x_unit.mp4",
+    "duration_s": 83.8,
+    "res": "1280x720",
+    "size_mb": 1.56
+  },
+  {
+    "vid": "V006800",
+    "file": "harvard_mcb80x/mcb80x_V006800_mcb80x_unit.mp4",
+    "filename": "mcb80x_V006800_mcb80x_unit.mp4",
+    "group": "MCB80x",
+    "title": "mcb80x_V006800_mcb80x_unit.mp4",
+    "duration_s": 45.0,
+    "res": "1280x720",
+    "size_mb": 0.84
+  },
+  {
+    "vid": "V006900",
+    "file": "harvard_mcb80x/mcb80x_V006900_l3_actionpot_the_currents_behind_the_action_potential.mp4",
+    "filename": "mcb80x_V006900_l3_actionpot_the_currents_behind_the_action_potential.mp4",
+    "group": "L3_ActionPot",
+    "title": "The Currents Behind the Action Potential",
+    "duration_s": 246.3,
+    "res": "1280x720",
+    "size_mb": 5.07
+  }
+]

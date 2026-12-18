@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HarvardX MCB80x 风格 · 生物电与动作电位交互动画模板</title>
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --paper: #F7F5F0;
+      --ink: #1A1D24;
+      --muted: #646D7A;
+      --k-purple: #8B63B8;
+      --k-purple-dark: #5D3B86;
+      --na-blue: #4F94D4;
+      --na-blue-dark: #2B679E;
+      --lipid-head: #D8D476;
+      --lipid-tail: #6CA37A;
+      --accent-red: #D93848;
+      --scope-green: #2AE858;
+      --mono: ui-monospace, "SF Mono", Menlo, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 32px 32px;
+    }
+    .stage {
+      width: 100%;
+      max-width: 1260px;
+      display: grid;
+      grid-template-rows: auto auto 1fr auto;
+      gap: 18px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1.5px solid #E8E6DF;
+      padding-bottom: 12px;
+    }
+    .header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .header .badge {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--paper);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #E2DFD6;
+    }
+    /* Top HarvardX E_m Voltage Scale Bar */
+    .em-bar {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 24px;
+      align-items: center;
+      padding: 14px 20px;
+      background: var(--paper);
+      border-radius: 14px;
+      border: 1px solid #E7E4DC;
+    }
+    .scale-wrap { position: relative; padding: 28px 14px 12px; }
+    .scale-readout {
+      text-align: center;
+      font-size: 28px;
+      font-weight: 800;
+      font-family: var(--mono);
+      margin-bottom: 10px;
+    }
+    .scale-track {
+      height: 4px;
+      background: #C4C9D1;
+      position: relative;
+      border-radius: 2px;
+    }
+    .scale-tick {
+      position: absolute;
+      top: -10px;
+      transform: translateX(-50%);
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+    .scale-tick::before {
+      content: "";
+      display: block;
+      width: 2px;
+      height: 12px;
+      background: #8B93A0;
+      margin: 0 auto 4px;
+    }
+    .em-pointer {
+      position: absolute;
+      top: -22px;
+      width: 0;
+      height: 0;
+      border-left: 8px solid transparent;
+      border-right: 8px solid transparent;
+      border-top: 12px solid var(--ink);
+      transform: translateX(-50%);
+      transition: left 0.12s ease-out;
+    }
+    /* Red callout counter (1 in N ions) */
+    .red-callout {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      justify-content: flex-end;
+    }
+    .red-callout svg { width: 72px; height: 42px; flex-shrink: 0; }
+    .red-num {
+      font-size: 26px;
+      font-weight: 800;
+      font-family: var(--mono);
+      color: var(--ink);
+      line-height: 1.1;
+    }
+    .red-num span { color: var(--accent-red); }
+    .red-sub { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
+    /* Main Interactive Canvas + Paper-Cut Overlay */
+    .canvas-card {
+      position: relative;
+      background: #FFFFFF;
+      border: 1.5px solid #E6E3DA;
+      border-radius: 16px;
+      overflow: hidden;
+      height: 410px;
+      box-shadow: 0 8px 28px rgba(20, 26, 38, 0.05);
+    }
+    canvas#membraneCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    /* Paper-cut tilted labels (MCB80x signature) */
+    .paper-label {
+      position: absolute;
+      background: #FAF8F2;
+      color: #1B1F27;
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 800;
+      padding: 5px 12px;
+      border: 1px solid #DCD7CA;
+      box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.12);
+      letter-spacing: 0.05em;
+      pointer-events: none;
+    }
+    .lbl-out { top: 18px; left: 22px; transform: rotate(-1.5deg); }
+    .lbl-in { bottom: 18px; left: 22px; transform: rotate(1.2deg); }
+    .lbl-k { top: 44%; left: 32%; background: #F3ECFA; border-color: #C7B0E2; color: var(--k-purple-dark); transform: translate(-50%, -50%) rotate(-1deg); }
+    .lbl-na { top: 44%; left: 68%; background: #EBF4FC; border-color: #A5CBEF; color: var(--na-blue-dark); transform: translate(-50%, -50%) rotate(1deg); }
+
+    /* Bottom Controls + Live Oscilloscope (SpikerBox style) */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 20px;
+    }
+    .controls {
+      background: var(--paper);
+      border: 1px solid #E7E4DC;
+      border-radius: 14px;
+      padding: 16px 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px 22px;
+      align-items: center;
+    }
+    .ctrl-item label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .ctrl-item label span { font-family: var(--mono); color: var(--muted); }
+    .ctrl-item input[type="range"] { width: 100%; accent-color: var(--ink); cursor: pointer; }
+    .ctrl-item.k input[type="range"] { accent-color: var(--k-purple); }
+    .ctrl-item.na input[type="range"] { accent-color: var(--na-blue); }
+    .btn-row {
+      grid-column: 1 / -1;
+      display: flex;
+      gap: 12px;
+      margin-top: 2px;
+    }
+    .btn {
+      padding: 9px 18px;
+      border-radius: 10px;
+      border: none;
+      font-weight: 800;
+      font-size: 13.5px;
+      cursor: pointer;
+      transition: transform 0.1s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-fire { background: var(--accent-red); color: #fff; }
+    .btn-reset { background: #E4E1D8; color: var(--ink); }
+
+    /* SpikerBox Oscilloscope */
+    .scope-box {
+      background: #0C1016;
+      border-radius: 14px;
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1.5px solid #222936;
+    }
+    .scope-head {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: #8CA0B8;
+      margin-bottom: 6px;
+    }
+    .scope-head strong { color: var(--scope-green); }
+    canvas#scopeCanvas { width: 100%; height: 118px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="header">
+      <h1>Guided Interactivity：神经细胞膜电位与动作电位实时仿真</h1>
+      <span class="badge">Inspired by HarvardX MCB80.1x · Editable Template</span>
+    </div>
+
+    <div class="em-bar">
+      <div class="scale-wrap">
+        <div class="scale-readout">E<sub>m</sub> = <span id="emVal">-70.0</span> mV</div>
+        <div class="scale-track">
+          <div class="scale-tick" style="left: 10%;">E<sub>K</sub><br>-80</div>
+          <div class="scale-tick" style="left: 60%;">0</div>
+          <div class="scale-tick" style="left: 90%;">E<sub>Na</sub><br>+60</div>
+          <div class="em-pointer" id="emPointer" style="left: 17%;"></div>
+        </div>
+      </div>
+
+      <div class="red-callout">
+        <svg viewBox="0 0 72 42" fill="none">
+          <circle cx="10" cy="32" r="5" stroke="#D93848" stroke-width="2.5" />
+          <path d="M14 28 L34 10 L70 10" stroke="#D93848" stroke-width="2.5" />
+        </svg>
+        <div>
+          <div class="red-num"><span>1</span> in <span id="ionRatio">100,000</span> ions</div>
+          <div class="red-sub">仅需极少数跨膜离子即可建立静息/动作电位</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="canvas-card">
+      <canvas id="membraneCanvas" width="1260" height="410"></canvas>
+      <div class="paper-label lbl-out">OUTSIDE · 胞外液 (高 Na⁺)</div>
+      <div class="paper-label lbl-in">INSIDE · 胞内液 (高 K⁺)</div>
+      <div class="paper-label lbl-k">K⁺ PERMEABILITY</div>
+      <div class="paper-label lbl-na">Na⁺ PERMEABILITY</div>
+    </div>
+
+    <div class="bottom-grid">
+      <div class="controls">
+        <div class="ctrl-item k">
+          <label><span>K⁺ 通透性 (P<sub>K</sub>)</span> <span id="pkLabel">1.00</span></label>
+          <input id="pkSlider" type="range" min="0.05" max="2.0" step="0.05" value="1.0" />
+        </div>
+        <div class="ctrl-item na">
+          <label><span>Na⁺ 通透性 (P<sub>Na</sub>)</span> <span id="pnaLabel">0.04</span></label>
+          <input id="pnaSlider" type="range" min="0.01" max="2.5" step="0.01" value="0.04" />
+        </div>
+        <div class="ctrl-item k">
+          <label><span>胞外 K⁺ 浓度 [K⁺]<sub>o</sub></span> <span id="koLabel">5 mM</span></label>
+          <input id="koSlider" type="range" min="2" max="40" step="1" value="5" />
+        </div>
+        <div class="ctrl-item na">
+          <label><span>胞外 Na⁺ 浓度 [Na⁺]<sub>o</sub></span> <span id="naoLabel">145 mM</span></label>
+          <input id="naoSlider" type="range" min="40" max="180" step="5" value="145" />
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-fire" id="btnFire">⚡ 触发一次动作电位 (Action Potential)</button>
+          <button class="btn btn-reset" id="btnReset">重置静息状态 (-70 mV)</button>
+        </div>
+      </div>
+
+      <div class="scope-box">
+        <div class="scope-head">
+          <span>LIVE SPIKE MONITOR · 实时膜电位示波器</span>
+          <strong id="phaseText">RESTING · 静息期</strong>
+        </div>
+        <canvas id="scopeCanvas" width="520" height="118"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const mCanvas = document.getElementById('membraneCanvas');
+    const mCtx = mCanvas.getContext('2d');
+    const sCanvas = document.getElementById('scopeCanvas');
+    const sCtx = sCanvas.getContext('2d');
+
+    const pkSlider = document.getElementById('pkSlider');
+    const pnaSlider = document.getElementById('pnaSlider');
+    const koSlider = document.getElementById('koSlider');
+    const naoSlider = document.getElementById('naoSlider');
+    const emValEl = document.getElementById('emVal');
+    const emPointer = document.getElementById('emPointer');
+    const ionRatioEl = document.getElementById('ionRatio');
+    const phaseText = document.getElementById('phaseText');
+
+    // Ion particles
+    const ions = [];
+    for (let i = 0; i < 42; i++) {
+      const isK = i < 21;
+      ions.push({
+        type: isK ? 'K' : 'Na',
+        x: Math.random() * 1260,
+        y: isK ? 265 + Math.random() * 125 : 24 + Math.random() * 120,
+        vx: (Math.random() - 0.5) * 1.4,
+        vy: (Math.random() - 0.5) * 1.4,
+        crossing: false
+      });
+    }
+
+    let apActive = false;
+    let apTime = 0;
+    const scopeHistory = new Array(260).fill(-70);
+
+    function calcGHK(pk, pna, ko, nao) {
+      const ki = 140;
+      const nai = 12;
+      const num = pk * ko + pna * nao;
+      const den = pk * ki + pna * nai;
+      return 61.5 * Math.log10(num / den);
+    }
+
+    function drawLipidBilayer(ctx, t) {
+      const midY = 205;
+      const kGapX = 403;
+      const naGapX = 857;
+      for (let x = 18; x < 1245; x += 22) {
+        if (Math.abs(x - kGapX) < 48 || Math.abs(x - naGapX) < 48) continue;
+        const wave = Math.sin(x * 0.015 + t * 0.002) * 3.5;
+        // Tails
+        ctx.strokeStyle = '#6CA37A';
+        ctx.lineWidth = 2.2;
+        ctx.beginPath();
+        ctx.moveTo(x - 3, midY - 26 + wave);
+        ctx.lineTo(x - 4, midY + 26 + wave);
+        ctx.moveTo(x + 3, midY - 26 + wave);
+        ctx.lineTo(x + 4, midY + 26 + wave);
+        ctx.stroke();
+        // Heads (watercolor olive-yellow)
+        ctx.fillStyle = '#D9D574';
+        ctx.strokeStyle = '#8C8941';
+        ctx.lineWidth = 1.4;
+        [midY - 30 + wave, midY + 30 + wave].forEach((hy) => {
+          ctx.beginPath();
+          ctx.arc(x, hy, 8.5, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+        });
+      }
+    }
+
+    function drawChannel(ctx, cx, cy, colorFill, colorStroke, openAmount) {
+      const gap = 8 + openAmount * 14;
+      ctx.save();
+      ctx.shadowColor = 'rgba(0,0,0,0.16)';
+      ctx.shadowBlur = 10;
+      ctx.shadowOffsetY = 4;
+      ctx.fillStyle = colorFill;
+      ctx.strokeStyle = colorStroke;
+      ctx.lineWidth = 3;
+      // Left & right protein subunits
+      [-1, 1].forEach((dir) => {
+        ctx.beginPath();
+        const x0 = cx + dir * (gap / 2);
+        const w = dir * 30;
+        ctx.roundRect(dir < 0 ? x0 + w : x0, cy - 48, 30, 96, 14);
+        ctx.fill();
+        ctx.stroke();
+      });
+      ctx.restore();
+    }
+
+    function step(t) {
+      let pk = parseFloat(pkSlider.value);
+      let pna = parseFloat(pnaSlider.value);
+      const ko = parseFloat(koSlider.value);
+      const nao = parseFloat(naoSlider.value);
+
+      if (apActive) {
+        apTime += 0.025;
+        if (apTime < 0.35) {
+          // Rapid depolarization (Na+ influx)
+          pna = 0.04 + 2.4 * Math.sin((apTime / 0.35) * Math.PI * 0.5);
+          pk = 1.0;
+          phaseText.textContent = 'DEPOLARIZATION · Na⁺ 通道急剧打开';
+          phaseText.style.color = '#4F94D4';
+        } else if (apTime < 0.85) {
+          // Repolarization (K+ efflux)
+          const u = (apTime - 0.35) / 0.50;
+          pna = Math.max(0.02, 2.4 * (1 - u * 1.4));
+          pk = 1.0 + 1.0 * Math.sin(u * Math.PI);
+          phaseText.textContent = 'REPOLARIZATION · K⁺ 外流复极化';
+          phaseText.style.color = '#B085E6';
+        } else if (apTime < 1.25) {
+          // Hyperpolarization undershoot
+          pna = 0.015;
+          pk = 1.45;
+          phaseText.textContent = 'UNDERSHOOT · 超极化不应期';
+          phaseText.style.color = '#F5B041';
+        } else {
+          apActive = false;
+          apTime = 0;
+          phaseText.textContent = 'RESTING · 静息期';
+          phaseText.style.color = '#2AE858';
+        }
+        pkSlider.value = pk.toFixed(2);
+        pnaSlider.value = pna.toFixed(2);
+      }
+
+      document.getElementById('pkLabel').textContent = pk.toFixed(2);
+      document.getElementById('pnaLabel').textContent = pna.toFixed(2);
+      document.getElementById('koLabel').textContent = `${ko} mM`;
+      document.getElementById('naoLabel').textContent = `${nao} mM`;
+
+      const em = calcGHK(pk, pna, ko, nao);
+      emValEl.textContent = em.toFixed(1);
+      // Map -90..+70 -> 5%..95%
+      const pct = Math.max(5, Math.min(95, ((em + 90) / 160) * 90 + 5));
+      emPointer.style.left = `${pct}%`;
+
+      const ratio = Math.max(12000, Math.round(100000 * (70 / Math.max(12, Math.abs(em)))));
+      ionRatioEl.textContent = ratio.toLocaleString();
+
+      // Update oscilloscope
+      scopeHistory.push(em);
+      if (scopeHistory.length > 260) scopeHistory.shift();
+
+      // Render membrane canvas
+      mCtx.clearRect(0, 0, 1260, 410);
+      // Subtle tint for extracellular vs intracellular
+      mCtx.fillStyle = '#FAFBFC';
+      mCtx.fillRect(0, 0, 1260, 205);
+      mCtx.fillStyle = '#F7F5EE';
+      mCtx.fillRect(0, 205, 1260, 205);
+
+      drawLipidBilayer(mCtx, t);
+      drawChannel(mCtx, 403, 205, '#9F79CC', '#5D3B86', Math.min(1, pk / 1.8));
+      drawChannel(mCtx, 857, 205, '#63A4E0', '#2B679E', Math.min(1, pna / 2.0));
+
+      // Move & draw ions
+      ions.forEach((ion) => {
+        if (ion.type === 'K') {
+          // K+ efflux when P_K high
+          if (Math.abs(ion.x - 403) < 28 && pk > 0.6 && ion.y > 140 && ion.y < 275) {
+            ion.y -= 1.8 * pk;
+          } else {
+            ion.x += ion.vx;
+            ion.y += ion.vy;
+          }
+          if (ion.y < 18) { ion.y = 385; ion.x = 340 + Math.random() * 140; }
+          if (ion.y > 392) ion.vy *= -1;
+        } else {
+          // Na+ influx when P_Na high
+          if (Math.abs(ion.x - 857) < 28 && pna > 0.25 && ion.y > 130 && ion.y < 275) {
+            ion.y += 2.2 * pna;
+          } else {
+            ion.x += ion.vx;
+            ion.y += ion.vy;
+          }
+          if (ion.y > 392) { ion.y = 22; ion.x = 790 + Math.random() * 140; }
+          if (ion.y < 18) ion.vy *= -1;
+        }
+        if (ion.x < 16 || ion.x > 1244) ion.vx *= -1;
+        // Bounce off membrane outside channels
+        const nearK = Math.abs(ion.x - 403) < 22 && ion.type === 'K';
+        const nearNa = Math.abs(ion.x - 857) < 22 && ion.type === 'Na';
+        if (!nearK && !nearNa && ion.y > 164 && ion.y < 246) {
+          ion.y = ion.y < 205 ? 162 : 248;
+          ion.vy *= -1;
+        }
+
+        mCtx.beginPath();
+        mCtx.arc(ion.x, ion.y, 11, 0, Math.PI * 2);
+        mCtx.fillStyle = ion.type === 'K' ? '#8B63B8' : '#4F94D4';
+        mCtx.fill();
+        mCtx.fillStyle = '#fff';
+        mCtx.font = 'bold 10px ui-monospace, monospace';
+        mCtx.textAlign = 'center';
+        mCtx.textBaseline = 'middle';
+        mCtx.fillText(ion.type + '+', ion.x, ion.y + 0.5);
+      });
+
+      // Render oscilloscope
+      sCtx.fillStyle = '#0C1016';
+      sCtx.fillRect(0, 0, 520, 118);
+      sCtx.strokeStyle = 'rgba(255,255,255,0.08)';
+      sCtx.lineWidth = 1;
+      [25, 59, 93].forEach((gy) => {
+        sCtx.beginPath(); sCtx.moveTo(0, gy); sCtx.lineTo(520, gy); sCtx.stroke();
+      });
+      sCtx.strokeStyle = '#2AE858';
+      sCtx.lineWidth = 2.4;
+      sCtx.beginPath();
+      scopeHistory.forEach((v, idx) => {
+        const x = (idx / (scopeHistory.length - 1)) * 520;
+        const y = 108 - ((v + 95) / 155) * 98;
+        if (idx === 0) sCtx.moveTo(x, y); else sCtx.lineTo(x, y);
+      });
+      sCtx.stroke();
+
+      requestAnimationFrame(step);
+    }
+
+    document.getElementById('btnFire').onclick = () => { apActive = true; apTime = 0; };
+    document.getElementById('btnReset').onclick = () => {
+      apActive = false; apTime = 0;
+      pkSlider.value = '1.0'; pnaSlider.value = '0.04';
+      koSlider.value = '5'; naoSlider.value = '145';
+      phaseText.textContent = 'RESTING · 静息期';
+      phaseText.style.color = '#2AE858';
+    };
+
+    requestAnimationFrame(step);
+  </script>
+</body>
+</html>
