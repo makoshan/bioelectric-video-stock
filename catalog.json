@@ -1,0 +1,142 @@
+[
+  {
+    "file": "harvard_mcb80x/00_intro_mcb80x_V003200.mp4",
+    "title": "Introduction to MCB80.1x (总览：水彩/剪纸/交互/胶片混剪)",
+    "tags": "总览 / 视觉参考 / Guided Interactivity",
+    "license": "HarvardX edX (学习参考)",
+    "duration_s": 91.6,
+    "res": "1280x720",
+    "size_mb": 7.5,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/01_emg_the_electromyograph_V002700.mp4",
+    "title": "DIY Lab: The Electromyograph (表面肌电 EMG 实拍与原理)",
+    "tags": "肌电 EMG / 贴片实拍 / 示波器波形",
+    "license": "HarvardX edX / Backyard Brains (学习参考)",
+    "duration_s": 407.4,
+    "res": "1280x720",
+    "size_mb": 54.2,
+    "sheet": "sheets/sheet_01_emg_the_electromyograph_V002700.jpg"
+  },
+  {
+    "file": "harvard_mcb80x/02_electrode_referencing_V002600.mp4",
+    "title": "DIY Lab: Electrode Referencing (参考电极与差分接法)",
+    "tags": "肌电 EMG / 参考电极 / 差分降噪",
+    "license": "HarvardX edX / Backyard Brains (学习参考)",
+    "duration_s": 359.5,
+    "res": "1280x720",
+    "size_mb": 32.4,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/03_recording_stimulating_nerve_V003100.mp4",
+    "title": "DIY Lab: Recording and Stimulating a Nerve (神经记录与电刺激)",
+    "tags": "神经记录 / 电刺激 / SpikerBox",
+    "license": "HarvardX edX / Backyard Brains (学习参考)",
+    "duration_s": 1629.4,
+    "res": "1280x720",
+    "size_mb": 243.1,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/04_rate_coding_V002800.mp4",
+    "title": "DIY Lab: Rate Coding (神经脉冲频率编码)",
+    "tags": "脉冲编码 / 神经解码 / 波形",
+    "license": "HarvardX edX / Backyard Brains (学习参考)",
+    "duration_s": 516.1,
+    "res": "1280x720",
+    "size_mb": 38.8,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/05_history_of_bioelectricity_V000100.mp4",
+    "title": "The History of Bioelectricity (生物电史：伽伐尼青蛙与伏打电堆)",
+    "tags": "生物电史 / 古典铜版画 / 剪纸定格",
+    "license": "HarvardX edX (学习参考)",
+    "duration_s": 120.6,
+    "res": "1280x720",
+    "size_mb": 10.9,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/06_resting_potential_V000400.mp4",
+    "title": "Introducing the Resting Potential (静息电位动画)",
+    "tags": "静息电位 / 细胞膜 / 离子通道",
+    "license": "HarvardX edX (学习参考)",
+    "duration_s": 248.6,
+    "res": "1280x720",
+    "size_mb": 16.2,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/07_ion_filters_V000600.mp4",
+    "title": "Ion Filters (离子选择性过滤通道动画)",
+    "tags": "离子通道 / 微观动画 / 膜蛋白",
+    "license": "HarvardX edX (学习参考)",
+    "duration_s": 204.1,
+    "res": "1280x720",
+    "size_mb": 13.0,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/08_sodium_potassium_pump_V000700.mp4",
+    "title": "The Sodium/Potassium Pump (钠钾泵动画)",
+    "tags": "钠钾泵 / 主动转运 / 膜电位",
+    "license": "HarvardX edX (学习参考)",
+    "duration_s": 217.3,
+    "res": "1280x720",
+    "size_mb": 13.5,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/09_fundamentals_action_potential_V001400.mp4",
+    "title": "Fundamentals of the Action Potential (动作电位基础与剪纸通道)",
+    "tags": "动作电位 / 剪纸动画 / 实机示波器",
+    "license": "HarvardX edX (学习参考)",
+    "duration_s": 281.6,
+    "res": "1280x720",
+    "size_mb": 20.5,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/10_voltage_gated_channels_V001100.mp4",
+    "title": "Voltage-Gated Channels (电压门控离子通道)",
+    "tags": "电压门控 / 动作电位 / 通道开合",
+    "license": "HarvardX edX (学习参考)",
+    "duration_s": 169.8,
+    "res": "1280x720",
+    "size_mb": 11.4,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/11_signals_in_nervous_system_V001600.mp4",
+    "title": "Signals in the Nervous System (神经系统信号传导)",
+    "tags": "大脑 / 神经传导 / 宏观到微观",
+    "license": "HarvardX edX (学习参考)",
+    "duration_s": 115.4,
+    "res": "1280x720",
+    "size_mb": 12.4,
+    "sheet": ""
+  },
+  {
+    "file": "harvard_mcb80x/12_myelinated_axons_V002400.mp4",
+    "title": "Myelinated Axons (髓鞘轴突跳跃传导动画)",
+    "tags": "轴突 / 髓鞘 / 跳跃传导",
+    "license": "HarvardX edX (学习参考)",
+    "duration_s": 176.5,
+    "res": "1280x720",
+    "size_mb": 15.3,
+    "sheet": ""
+  },
+  {
+    "file": "public_domain_16mm/0433_Human_Brain_1955_16mm_PublicDomain.mp4",
+    "title": "The Human Brain (Encyclopedia Britannica Films, 1955 16mm)",
+    "tags": "大脑 / 神经传导 / 16mm 复古黑白胶片 / 公共领域可商用",
+    "license": "Public Domain (Internet Archive)",
+    "duration_s": 617.2,
+    "res": "640x480",
+    "size_mb": 61.6,
+    "sheet": "sheets/sheet_0433_Human_Brain_1955_16mm_PublicDomain.jpg"
+  }
+]
