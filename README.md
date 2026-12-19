@@ -1,21 +1,21 @@
 # bioelectric-video-stock（纯动画 · 零人物生物电视频素材库）
 
-面向神经电生理、脑机接口（BCI）与表面肌电（sEMG）科普视频的**纯动画零人物素材库**——彻底剔除真人讲课/出镜镜头，共收录 **60 支纯动画视频素材**（`15` 条原创无字 MiniMax H3 衍生底片 + `39` 支 HarvardX MCB80.1x 纯动画/白底交互演示 + `6` 条 1955 公共领域 16mm 脑科学空镜）+ `1` 套可录屏膜电位交互仿真器 + `5` 课 43 单元原版课程文本归档。
+面向神经电生理、脑机接口（BCI）与表面肌电（sEMG）科普视频的**纯动画零人物素材库**——彻底剔除真人讲课/出镜镜头，共收录 **68 支纯动画视频素材**（`23` 条原创无字 MiniMax H3 衍生底片 + `39` 支 HarvardX MCB80.1x 纯动画/白底交互演示 + `6` 条 1955 公共领域 16mm 脑科学空镜）+ `1` 套可录屏膜电位交互仿真器 + `5` 课 43 单元原版课程文本归档。
 
 ## 一、视觉联检总览（直接看图选镜头）
 
-### 1.1 原创无字 MiniMax H3 衍生底片 — 15 镜全览（5×3，全过防血肉/防人物硬门禁）
-![15 Original Zero-Human H3 Bioelectric Animation Clips](sheets/sheet_original_h3_stock_all15.jpg)
+### 1.1 原创无字 MiniMax H3 衍生底片 — 23 镜全览（6×4，全过防血肉/防人物硬门禁）
+![23 Original Zero-Human H3 Bioelectric Animation Clips](sheets/sheet_original_h3_stock_all23.jpg)
 
-### 1.2 早期 7 镜与 4 大风格精选联检图
-| 7 镜全览（`s01–s07`） | 4 大画风精选（`2×2`） |
+### 1.2 最新扩展批次（`s16–s23`）与早期画风精选联检图
+| 新增 8 镜工程/BCI/EMG 高频空镜（`s16–s23`） | 4 大基础画风精选（`2×2`） |
 | :---: | :---: |
-| ![7-clip gallery](sheets/sheet_original_h3_stock_all7.jpg) | ![4-clip showcase](sheets/sheet_original_h3_stock_2x2.jpg) |
+| ![s16-s23 new batch](sheets/sheet_original_h3_stock_s16_s23.jpg) | ![4-clip showcase](sheets/sheet_original_h3_stock_2x2.jpg) |
 
 ### 1.3 HarvardX MCB80.1x 精筛 39 支零人物纯动画总览墙（已剔除全部真人讲课与访谈）
 ![39 Zero-Human MCB80.1x Animations](sheets/sheet_mcb80x_animations_only_39.jpg)
 
-## 二、原创无字 MiniMax H3 衍生底片（15 条 × 5.1s，`1024×576 @ 24fps`，克隆即用）
+## 二、原创无字 MiniMax H3 衍生底片（23 条 × 5.1s，`1024×576 @ 24fps`，克隆即用）
 
 | # | 文件（仓库直存） | 视觉风格 | 画面与物理机理 | 适用场景 |
 | :---: | :--- | :--- | :--- | :--- |
@@ -34,9 +34,17 @@
 | `13` | [`s13_differential_noise_cancel.mp4`](original_stock/h3_clips/s13_differential_noise_cancel.mp4) | 暖纸工程线稿 | 两路含 50Hz 干扰信号进三角差分放大器输出纯平翠绿尖峰 | 第 5 课（共模干扰差分降噪） |
 | `14` | [`s14_hydration_shell_filter.mp4`](original_stock/h3_clips/s14_hydration_shell_filter.mp4) | 桌面水彩剪纸微距 | 紫色 `K+` 脱去米奇水分子壳滑入滤器，蓝色 `Na+` 带壳被弹回 | 第 1 课（选择性滤器水合能） |
 | `15` | [`s15_action_potential_oscilloscope.mp4`](original_stock/h3_clips/s15_action_potential_oscilloscope.mp4) | 复古实验室示波器 | 炭黑荧光屏高对比标准动作电位尖峰与复极化下冲波形 | 第 3 课（动作电位波形） |
+| `16` | [`s16_electrode_skin_rc.mp4`](original_stock/h3_clips/s16_electrode_skin_rc.mp4) | 桌面水彩剪纸 | 拉丝金电极圆盘 → 角质层并联陶土电阻/灰蓝电容 → 深青微伏肌电波 | 干/湿电极接触阻抗模型 |
+| `17` | [`s17_bandpass_notch_funnel.mp4`](original_stock/h3_clips/s17_bandpass_notch_funnel.mp4) | 暖纸工程线稿 | 宽频杂波穿过三道几何滤网，筛除漂移与 50Hz 工频只留纯平翠绿尖峰 | 20–450 Hz 带通 + 陷波滤波 |
+| `18` | [`s18_muap_superposition.mp4`](original_stock/h3_clips/s18_muap_superposition.mp4) | 黑白钢笔版画 | 5 路异步微观运动单位脉冲汇入圆镜叠加成高幅随机 sEMG 复合波形 | MUAP 叠加成表面肌电 |
+| `19` | [`s19_16ch_ring_heatmap.mp4`](original_stock/h3_clips/s19_16ch_ring_heatmap.mp4) | 抽象环形阵列 | 16 颗极简金点电极环按发力方向亮起青绿/琥珀能量弧与放射刻度（零人体） | 多通道环形肌电空间分布 |
+| `20` | [`s20_donning_shift_5mm.mp4`](original_stock/h3_clips/s20_donning_shift_5mm.mp4) | 暖纸工程双屏 | 左右对比电极相对纤维束位移 5mm 导致各通道幅值重新分配 | 跨佩戴重戴域偏移问题 |
+| `21` | [`s21_bidirectional_bipolar.mp4`](original_stock/h3_clips/s21_bidirectional_bipolar.mp4) | 白底水彩科教 | 神经肌肉接头火花沿纤维双向扩散电环，经双极探针在示波器扫出双相波 | 肌纤维双向传播与双极采集 |
+| `22` | [`s22_eeg_band_prism.mp4`](original_stock/h3_clips/s22_eeg_band_prism.mp4) | 暗底荧光示波器 | 混合脑电波穿过玻璃棱镜色散为慢（蓝紫）/中（青绿）/快（琥珀）三条节律 | EEG 频带拆解（θ / α / β） |
+| `23` | [`s23_adc_24bit_vs_12bit.mp4`](original_stock/h3_clips/s23_adc_24bit_vs_12bit.mp4) | 暖纸工程坐标图 | 上下对比 12-bit 粗糙阶梯量化 vs 24-bit 紧贴平滑模拟曲线的精细采样 | ADS1298 24-bit ADC 优势 |
 
-- 全部 `15` 张无字高清静态首帧位于 [`original_stock/keyframes/`](original_stock/keyframes/)。
-- 可复现批跑脚本 [`original_stock/batch_gen_original_h3.py`](original_stock/batch_gen_original_h3.py) 内置代码级防恐怖谷血肉与防人物硬门禁 `assert_safe_bio_prompt()`，随时可继续按同风格扩充新镜头。
+- 全部 `23` 张无字高清静态首帧位于 [`original_stock/keyframes/`](original_stock/keyframes/)（`s01–s15` 为云端生图 + `s16–s23` 为本地 DGX Spark `FLUX.2 Klein 9B NVFP4` 4.5s/张产出）。
+- 可复现批跑脚本 [`original_stock/batch_gen_original_h3.py`](original_stock/batch_gen_original_h3.py) 与双机并发调度器 [`original_stock/multi_node_h3.py`](original_stock/multi_node_h3.py) 均内置代码级防恐怖谷血肉与防人物硬门禁，支持 RTX 5070 Ti + DGX Spark GB10 并发扩充新镜头。
 
 ## 三、1955 公共领域《The Human Brain》16mm 精选 1080p 空镜（6 条 × 5.0s，仓库直存）
 
