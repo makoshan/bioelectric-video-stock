@@ -1,0 +1,288 @@
+0
+00:00:00,339 --> 00:00:02,880
+David Cox: We're going to spend the next few sections exploring
+
+1
+00:00:02,880 --> 00:00:06,630
+these electrical properties in an individual cell in the nervous system,
+
+2
+00:00:06,630 --> 00:00:11,940
+working from small to big, simple to complex.
+
+3
+00:00:11,940 --> 00:00:14,580
+Although there are many different kinds of neurons,
+
+4
+00:00:14,580 --> 00:00:18,494
+the same basic electrical principles underlie their function.
+
+5
+00:00:18,494 --> 00:00:21,660
+We'll start by looking at the electrical principles that come into play when
+
+6
+00:00:21,660 --> 00:00:23,840
+the cell is at rest.
+
+7
+00:00:23,840 --> 00:00:27,990
+If we look at a typical neuron, you can see that it has a variety of parts--
+
+8
+00:00:27,990 --> 00:00:32,060
+a cell body, or soma, that houses the cell's nucleus
+
+9
+00:00:32,060 --> 00:00:34,580
+and a variety of cellular machinery.
+
+10
+00:00:34,580 --> 00:00:37,550
+Extending out from the cell body are fine processes
+
+11
+00:00:37,550 --> 00:00:41,000
+called "axons" and "dendrites."
+
+12
+00:00:41,000 --> 00:00:43,430
+The outer surface of all of these parts is made up
+
+13
+00:00:43,430 --> 00:00:46,700
+of a bilayer of lipid molecules that partition the inside
+
+14
+00:00:46,700 --> 00:00:49,170
+of the cell from the outside.
+
+15
+00:00:49,170 --> 00:00:51,947
+This is called the "cell membrane."
+
+16
+00:00:51,947 --> 00:00:54,280
+We'll be spending a good deal of time talking about each
+
+17
+00:00:54,280 --> 00:00:56,140
+of these various parts of the neuron.
+
+18
+00:00:56,140 --> 00:00:59,020
+But for now, let's just concern ourselves with a small patch
+
+19
+00:00:59,020 --> 00:01:01,780
+of membrane somewhere on the soma.
+
+20
+00:01:01,780 --> 00:01:04,959
+There's an awful lot of important stuff going on in this humble little patch
+
+21
+00:01:04,959 --> 00:01:06,340
+of membrane.
+
+22
+00:01:06,340 --> 00:01:10,660
+Even when the cell is at rest, it's not electrically neutral.
+
+23
+00:01:10,660 --> 00:01:12,120
+If you measure the voltage--
+
+24
+00:01:12,120 --> 00:01:14,410
+the difference in electrical potential energy
+
+25
+00:01:14,410 --> 00:01:19,780
+across this membrane between the inside and the outside of a living neuron--
+
+26
+00:01:19,780 --> 00:01:21,940
+you'll see a small, but important voltage
+
+27
+00:01:21,940 --> 00:01:25,090
+called the "membrane potential."
+
+28
+00:01:25,090 --> 00:01:29,650
+You might be familiar with the idea of potential energy, or stored energy.
+
+29
+00:01:29,650 --> 00:01:33,130
+A battery, for instance, generates an electical potential, or voltage,
+
+30
+00:01:33,130 --> 00:01:36,710
+between its positive and negative terminals.
+
+31
+00:01:36,710 --> 00:01:39,500
+When we hook up a wire across the terminals,
+
+32
+00:01:39,500 --> 00:01:41,680
+this electrical potential causes electrons
+
+33
+00:01:41,680 --> 00:01:46,112
+to flow through the wire from the negative terminal to the positive one.
+
+34
+00:01:46,112 --> 00:01:51,420
+We can use this flow of electrons to do work, such as lighting this light bulb.
+
+35
+00:01:51,420 --> 00:01:53,820
+If we measure the potential difference between the inside
+
+36
+00:01:53,820 --> 00:01:56,760
+and outside of a neuron at rest, we measure a voltage
+
+37
+00:01:56,760 --> 00:02:00,500
+of about negative 70 millivolts.
+
+38
+00:02:00,500 --> 00:02:02,780
+Voltage is a relative quantity.
+
+39
+00:02:02,780 --> 00:02:06,936
+We can only really meaningfully talk about the voltage between two points.
+
+40
+00:02:06,936 --> 00:02:09,560
+When we say that the voltage at a particular point in a circuit
+
+41
+00:02:09,560 --> 00:02:12,440
+is a certain number of millivolts, we must also
+
+42
+00:02:12,440 --> 00:02:15,510
+define what point we're calling zero.
+
+43
+00:02:15,510 --> 00:02:18,300
+By convention, neurophysiologists consider the outside
+
+44
+00:02:18,300 --> 00:02:21,930
+of the cell to be this reference, which, in electrical nomenclature,
+
+45
+00:02:21,930 --> 00:02:24,760
+is called the "ground."
+
+46
+00:02:24,760 --> 00:02:27,990
+Voltages inside the cell are measured with respect
+
+47
+00:02:27,990 --> 00:02:30,960
+to this extracellular ground.
+
+48
+00:02:30,960 --> 00:02:33,480
+To give you some perspective, a double-A battery
+
+49
+00:02:33,480 --> 00:02:37,360
+has an electrical potential of 1.5 volts.
+
+50
+00:02:37,360 --> 00:02:41,400
+So this resting potential in the cell at negative 70 millivolts
+
+51
+00:02:41,400 --> 00:02:44,790
+is about 20 times smaller in magnitude.
+
+52
+00:02:44,790 --> 00:02:47,670
+So the neuron has a small, but not insignificant
+
+53
+00:02:47,670 --> 00:02:50,010
+voltage across the cell membrane.
+
+54
+00:02:50,010 --> 00:02:51,660
+How did it get this way?
+
+55
+00:02:51,660 --> 00:02:54,430
+Well, first, let's state what it's not.
+
+56
+00:02:54,430 --> 00:02:57,600
+It's not a battery, like the double-A we showed you earlier.
+
+57
+00:02:57,600 --> 00:03:01,140
+Batteries like that generate voltages through chemistry,
+
+58
+00:03:01,140 --> 00:03:04,560
+electrochemical reactions that release electrons on one side
+
+59
+00:03:04,560 --> 00:03:07,980
+and that use up electrons on the other side of the battery.
+
+60
+00:03:07,980 --> 00:03:10,890
+The key to understanding how neurons generate a resting potential
+
+61
+00:03:10,890 --> 00:03:15,290
+lies in the stuff on either side of that humble cell membrane.
+
+62
+00:03:15,290 --> 00:03:18,320
+Both the inside and outside of the cell are basically
+
+63
+00:03:18,320 --> 00:03:22,020
+made up of water with a host of stuff--
+
+64
+00:03:22,020 --> 00:03:29,935
+proteins, ions, and sugars.
+
+65
+00:03:32,600 --> 00:03:35,690
+There are a whole host charged ions and molecules
+
+66
+00:03:35,690 --> 00:03:41,810
+floating in and around the cell, including magnesium, bicarbonate,
+
+67
+00:03:41,810 --> 00:03:46,640
+phosphate, sulfate, and many proteins.
+
+68
+00:03:46,640 --> 00:03:49,910
+We'll be focusing, for now, on just a few key players--
+
+69
+00:03:49,910 --> 00:03:56,820
+the charged ions, sodium, potassium, calcium, and chloride,
+
+70
+00:03:56,820 --> 00:03:59,210
+which are present in reasonably high concentrations
+
+71
+00:03:59,210 --> 00:04:03,260
+and are important in generating a resting potential in the neuron.
+

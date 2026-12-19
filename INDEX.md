@@ -55,9 +55,10 @@
 - [`public_domain_16mm/clips/pd05_piano_fine_motor_5s.mp4`](public_domain_16mm/clips/pd05_piano_fine_motor_5s.mp4) — 精细手指运动控制复古空镜（1080p）
 - [`public_domain_16mm/clips/pd06_visual_memory_flow_5s.mp4`](public_domain_16mm/clips/pd06_visual_memory_flow_5s.mp4) — 视觉输入到大脑信息检索复古流程图（1080p）
 
-## 四、可录屏离线交互仿真器 & 原版课程文本
+## 四、可录屏离线交互仿真器、官方教学图版（30 张）与原版课程文本
 
 - [`interactive_templates/guided-interactivity-template.html`](interactive_templates/guided-interactivity-template.html) — 白底 Guided Interactivity 实时膜电位/动作电位仿真（拖滑块改变 `P_K` / `P_Na` 与胞外浓度 + 一键触发动作电位荧光示波器，可直接 60fps 录屏当视频素材）
+- [`harvard_mcb80x_diagrams/`](harvard_mcb80x_diagrams/) — 全 5 课 **30 张官方课程 PNG/GIF 教学插图与动图**（含 `Kmoving_v2.gif`、`1_Zoom_Bar_to_Cell.gif`、`3_Difffusion_Electrostatic_Label.gif`、`Voltage_003_animated_v2.gif`、`bilayer.png`、`k_channel.png`、`na_channel.png` 等完整归档与 `manifest.json`）+ `V000400`《Introducing the Resting Potential》官方完整英文字幕 [`V000400_resting_potential_transcript.srt`](harvard_mcb80x_diagrams/V000400_resting_potential_transcript.srt)
 - [`harvard_mcb80x_texts/`](harvard_mcb80x_texts/) — 第 1–5 课共 43 单元原版课程文本归档
 
 ## 五、HarvardX MCB80.1x 精筛 39 支零人物纯动画直链（总计 `278.9 MB`，托管于 Release [`v1.1.0-animations-only`](https://github.com/makoshan/bioelectric-video-stock/releases/tag/v1.1.0-animations-only)）
