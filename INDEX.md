@@ -1,10 +1,12 @@
 # bioelectric-video-stock（纯动画 · 零人物生物电视频素材库）
 
-面向神经电生理、脑机接口（BCI）与表面肌电（sEMG）科普视频的**纯动画零人物素材库**——彻底剔除真人讲课/出镜镜头，共收录 **68 支纯动画视频素材**（`23` 条原创无字 MiniMax H3 衍生底片 + `39` 支 HarvardX MCB80.1x 纯动画/白底交互演示 + `6` 条 1955 公共领域 16mm 脑科学空镜）+ `1` 套可录屏膜电位交互仿真器 + `5` 课 43 单元原版课程文本归档。
+面向神经电生理、脑机接口（BCI）与表面肌电（sEMG）科普视频的**纯动画零人物素材库**——彻底剔除真人讲课/出镜镜头，共收录 **76 支纯动画视频素材**（`31` 条原创无字 MiniMax H3 衍生底片 + `39` 支 HarvardX MCB80.1x 纯动画/白底交互演示 + `6` 条 1955 公共领域 16mm 脑科学空镜）+ `1` 套可录屏膜电位交互仿真器 + `7` 章全量原版课程文本与双语字幕。
 
 ## 一、视觉联检总览（直接看图选镜头）
 
-### 1.1 原创无字 MiniMax H3 衍生底片 — 23 镜全览（6×4，全过防血肉/防人物硬门禁）
+### 1.1 原创无字 MiniMax H3 衍生底片 — 全览与最新 `8.00s` 加长批次（`s24–s31`）
+![s24-s31 8s long shots](sheets/sheet_original_h3_stock_s24_s31.jpg)
+
 ![23 Original Zero-Human H3 Bioelectric Animation Clips](sheets/sheet_original_h3_stock_all23.jpg)
 
 ### 1.2 最新扩展批次（`s16–s23`）与早期画风精选联检图
@@ -15,7 +17,7 @@
 ### 1.3 HarvardX MCB80.1x 精筛 39 支零人物纯动画总览墙（已剔除全部真人讲课与访谈）
 ![39 Zero-Human MCB80.1x Animations](sheets/sheet_mcb80x_animations_only_39.jpg)
 
-## 二、原创无字 MiniMax H3 衍生底片（23 条 × 5.1s，`1024×576 @ 24fps`，克隆即用）
+## 二、原创无字 MiniMax H3 衍生底片（`s01–s23` × `5.17s` + `s24–s31` × `8.00s`，`1024×576 @ 24fps`，克隆即用）
 
 | # | 文件（仓库直存） | 视觉风格 | 画面与物理机理 | 适用场景 |
 | :---: | :--- | :--- | :--- | :--- |
@@ -42,9 +44,17 @@
 | `21` | [`s21_bidirectional_bipolar.mp4`](original_stock/h3_clips/s21_bidirectional_bipolar.mp4) | 白底水彩科教 | 神经肌肉接头火花沿纤维双向扩散电环，经双极探针在示波器扫出双相波 | 肌纤维双向传播与双极采集 |
 | `22` | [`s22_eeg_band_prism.mp4`](original_stock/h3_clips/s22_eeg_band_prism.mp4) | 暗底荧光示波器 | 混合脑电波穿过玻璃棱镜色散为慢（蓝紫）/中（青绿）/快（琥珀）三条节律 | EEG 频带拆解（θ / α / β） |
 | `23` | [`s23_adc_24bit_vs_12bit.mp4`](original_stock/h3_clips/s23_adc_24bit_vs_12bit.mp4) | 暖纸工程坐标图 | 上下对比 12-bit 粗糙阶梯量化 vs 24-bit 紧贴平滑模拟曲线的精细采样 | ADS1298 24-bit ADC 优势 |
+| `24` | [`s24_innervation_zone_cancel.mp4`](original_stock/h3_clips/s24_innervation_zone_cancel.mp4) | 桌面水彩剪纸（`8.0s`） | 金星同心涟漪对称扩散 + 居中黄铜探针抵消 vs 右侧玻璃板亮翠绿光点 | De Luca 1997 神经支配区 |
+| `25` | [`s25_double_differential_3bar.mp4`](original_stock/h3_clips/s25_double_differential_3bar.mp4) | 暖纸工程线稿（`8.0s`） | 三杆平行黄铜条 + 双三角差分削平背景琥珀串扰，只留锐利翠绿尖峰 | 三杆双差分 `V1-2V2+V3` |
+| `26` | [`s26_emg_force_nonlinearity.mp4`](original_stock/h3_clips/s26_emg_force_nonlinearity.mp4) | 白底科教仪器（`8.0s`） | 上屏琥珀肌电持续暴涨，下屏橙红曲线陡升后自然拐入水平饱和平台 | 肌电-肌力非线性脱钩 |
+| `27` | [`s27_fatigue_spectrum_shift.mp4`](original_stock/h3_clips/s27_fatigue_spectrum_shift.mp4) | 复古暖纸仪器（`8.0s`） | 示波器波形变化 + 底部双频谱山峰平滑左移，纸面零竖褶 | 肌肉疲劳中位频率左移 |
+| `28` | [`s28_forearm_8ch_ring_band.mp4`](original_stock/h3_clips/s28_forearm_8ch_ring_band.mp4) | 极简钢笔等轴（`8.0s`） | 抽象陶瓷圆筒 + 8 颗金点智能环带依次亮起青绿/琥珀脉冲波（零人体） | Saponas 2008 8 路环腕 |
+| `29` | [`s29_sliding_window_features.mp4`](original_stock/h3_clips/s29_sliding_window_features.mp4) | 暖纸工程线稿（`8.0s`） | 8 路波形涌入透明蓝矩形滑窗，右侧特征能量柱矩阵实时同步起伏 | 250 ms 滑窗特征提取 |
+| `30` | [`s30_svm_five_finger_clusters.mp4`](original_stock/h3_clips/s30_svm_five_finger_clusters.mp4) | 3b1b 暗底转场（`8.0s`） | 五色点云精准五边形分类边界平滑过渡至暗黑星幕（零文字） | 五指线性 SVM 分类边界 |
+| `31` | [`s31_subcutaneous_lowpass_filter.mp4`](original_stock/h3_clips/s31_subcutaneous_lowpass_filter.mp4) | 桌面水彩分层（`8.0s`） | 底层锐利翠绿尖峰穿过 3 层磨砂扩散板，顶层化成平缓琥珀慢波 | 皮下脂肪组织低通滤波 |
 
-- 全部 `23` 张无字高清静态首帧位于 [`original_stock/keyframes/`](original_stock/keyframes/)（`s01–s15` 为云端生图 + `s16–s23` 为本地 DGX Spark `FLUX.2 Klein 9B NVFP4` 4.5s/张产出）。
-- 可复现批跑脚本 [`original_stock/batch_gen_original_h3.py`](original_stock/batch_gen_original_h3.py) 与双机并发调度器 [`original_stock/multi_node_h3.py`](original_stock/multi_node_h3.py) 均内置代码级防恐怖谷血肉与防人物硬门禁，支持 RTX 5070 Ti + DGX Spark GB10 并发扩充新镜头。
+- 全部 `31` 张无字高清静态首帧位于 [`original_stock/keyframes/`](original_stock/keyframes/)（`s01–s15` 为云端生图 + `s16–s31` 为本地 DGX Spark `FLUX.2 Klein 9B NVFP4` 3–4.5s/张产出）。
+- 可复现批跑脚本 [`original_stock/batch_gen_s24_s31.py`](original_stock/batch_gen_s24_s31.py)（默认 `length=192` / `8.00s` + 平整纸面防竖褶约束）与 [`original_stock/batch_gen_original_h3.py`](original_stock/batch_gen_original_h3.py) 均内置代码级防恐怖谷血肉与防人物硬门禁。
 
 ## 三、1955 公共领域《The Human Brain》16mm 精选 1080p 空镜（6 条 × 5.0s，仓库直存）
 
@@ -58,8 +68,10 @@
 ## 四、可录屏离线交互仿真器、官方教学图版（30 张）与原版课程文本
 
 - [`interactive_templates/guided-interactivity-template.html`](interactive_templates/guided-interactivity-template.html) — 白底 Guided Interactivity 实时膜电位/动作电位仿真（拖滑块改变 `P_K` / `P_Na` 与胞外浓度 + 一键触发动作电位荧光示波器，可直接 60fps 录屏当视频素材）
-- [`harvard_mcb80x_diagrams/`](harvard_mcb80x_diagrams/) — 全 5 课 **30 张官方课程 PNG/GIF 教学插图与动图**（含 `Kmoving_v2.gif`、`1_Zoom_Bar_to_Cell.gif`、`3_Difffusion_Electrostatic_Label.gif`、`Voltage_003_animated_v2.gif`、`bilayer.png`、`k_channel.png`、`na_channel.png` 等完整归档与 `manifest.json`）+ `V000400`《Introducing the Resting Potential》官方完整英文字幕 [`V000400_resting_potential_transcript.srt`](harvard_mcb80x_diagrams/V000400_resting_potential_transcript.srt)
-- [`harvard_mcb80x_texts/`](harvard_mcb80x_texts/) — 第 1–5 课共 43 单元原版课程文本归档
+- [`harvard_mcb80x_diagrams/`](harvard_mcb80x_diagrams/) — 全课程 **36 张官方课程 PNG/GIF 教学插图与动图**（原 29 张 + 补齐 Introduction/Extras 7 张：`Galvani.png`、`Resistance.png`、`Doorway.png`、`bilayer-with-channels-hi-res.png`、`David_Cox_Oval.png`、`Resetdates.png`、`verified_lock_icon_example.png`）+ `V000400`《Introducing the Resting Potential》字幕
+- [`harvard_mcb80x_subtitles/`](harvard_mcb80x_subtitles/) 与 [`harvard_mcb80x_subtitles_zh/`](harvard_mcb80x_subtitles_zh/) — 全课程 **61/61 支官方视频完整英文字幕 + 61/61 份中文字幕 SRT**（0 跳过、0 失败；注：edX 中文字幕标注为官方 AI 译本）
+- [`harvard_mcb80x_texts/`](harvard_mcb80x_texts/) — **全 7 章 / 19 小节 / 70 单元原版课程文本补全归档**（`00_Introduction.md`、`01`–`05` 核心五课、`01b`–`04b` 每课导言与 `Extras!`、`06_Final_Exam_and_Final_Words.md` 期末说明与结语，共计 2,653 行；另附 `07_Practice_Questions_ReadOnly.md` 118 道非考试练习题标题索引，题干因 edX 前端动态渲染未抓取、45 道期末计分题受限跳过）
+- [`mcb80x_full_blocks_manifest.json`](mcb80x_full_blocks_manifest.json) 与 [`mcb80x_video_delta_audit.json`](mcb80x_video_delta_audit.json) — 446 个课程块全量清单与 61 支官方视频差集审计（本地 `harvard_mcb80x/` 现有 67 支 MP4 已 100% 覆盖全部 61 支官方 video 块，0 遗漏）
 
 ## 五、HarvardX MCB80.1x 精筛 39 支零人物纯动画直链（总计 `278.9 MB`，托管于 Release [`v1.1.0-animations-only`](https://github.com/makoshan/bioelectric-video-stock/releases/tag/v1.1.0-animations-only)）
 
